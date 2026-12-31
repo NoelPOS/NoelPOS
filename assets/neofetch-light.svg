@@ -11,7 +11,7 @@
 <text x="409.6" y="129.0" xml:space="preserve"><tspan fill="#656d76">---------------</tspan></text>
 <text x="409.6" y="150.0" xml:space="preserve"><tspan fill="#8250df">Role</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">Software Engineer (backend)</tspan></text>
 <text x="409.6" y="171.0" xml:space="preserve"><tspan fill="#8250df">Company</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">EffortX Foundation</tspan></text>
-<text x="409.6" y="192.0" xml:space="preserve"><tspan fill="#8250df">Uptime</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">4 years, 1 months of writing code</tspan></text>
+<text x="409.6" y="192.0" xml:space="preserve"><tspan fill="#8250df">Uptime</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">4 years, 2 months of writing code</tspan></text>
 <text x="409.6" y="213.0" xml:space="preserve"><tspan fill="#8250df">Languages</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">TypeScript, Java, Go, C#, Python</tspan></text>
 <text x="409.6" y="234.0" xml:space="preserve"><tspan fill="#8250df">Backend</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">NestJS, Spring Boot, ASP.NET Core</tspan></text>
 <text x="409.6" y="255.0" xml:space="preserve"><tspan fill="#8250df">Frontend</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">React, Next.js, React Native</tspan></text>
@@ -22,6 +22,6 @@
 <text x="409.6" y="360.0" xml:space="preserve"><tspan fill="#8250df">Public repos</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">12</tspan></text>
 <text x="409.6" y="381.0" xml:space="preserve"><tspan fill="#8250df">Location</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">Bangkok, TH (UTC+7)</tspan></text>
 <rect x="409.6" y="394.0" width="22" height="14" rx="2" fill="#ff7b72"/><rect x="435.6" y="394.0" width="22" height="14" rx="2" fill="#ffa657"/><rect x="461.6" y="394.0" width="22" height="14" rx="2" fill="#e3b341"/><rect x="487.6" y="394.0" width="22" height="14" rx="2" fill="#7ee787"/><rect x="513.6" y="394.0" width="22" height="14" rx="2" fill="#56d4dd"/><rect x="539.6" y="394.0" width="22" height="14" rx="2" fill="#79c0ff"/><rect x="565.6" y="394.0" width="22" height="14" rx="2" fill="#d2a8ff"/><rect x="591.6" y="394.0" width="22" height="14" rx="2" fill="#f778ba"/>
-<text x="24" y="444.0" font-size="11" fill="#656d76">refreshed 2026-12-31 by a GitHub Action</text>
+<text x="24" y="444.0" font-size="11" fill="#656d76">refreshed 2027-01-01 by a GitHub Action</text>
 </g>
 </svg>
